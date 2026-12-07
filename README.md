@@ -50,4 +50,4 @@ We may update this Privacy Policy from time to time to reflect app updates or le
 
 ### 7. Contact Us
 If you have any questions about this Privacy Policy or the App, please contact us at:
-**[therespulseapps@icloud.com]**
+therespulseapps@icloud.com
